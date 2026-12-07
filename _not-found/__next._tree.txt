@@ -1,4 +1,4 @@
-:HL["/kotejebi-demo/_next/static/chunks/391bvy12x7y7p.css","style"]
+:HL["/kotejebi-demo/_next/static/chunks/120vpo48_1d1d.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"OVHouGYJOB_HdUjvVm96q","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"msA268uLtoYynLIu7B2IU","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
