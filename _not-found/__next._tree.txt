@@ -2,4 +2,4 @@
 :HL["/kotejebi-demo/_next/static/chunks/0u4iwjjfgn6-v.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"__vY_3kUM9OdrfGro2xsO","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"cpT19a6U0Tja1zhosIiI9","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
