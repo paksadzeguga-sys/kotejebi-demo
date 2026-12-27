@@ -1,0 +1,11 @@
+:HL["/kotejebi-demo/_next/static/chunks/2qy2uc2usk30p.css","style"]
+:HL["/kotejebi-demo/_next/static/chunks/0u4iwjjfgn6-v.css","style"]
+:HL["/kotejebi-demo/_next/static/media/ba390068d7828777-s.p.3jyn3nx1h9idx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kotejebi-demo/_next/static/media/d2aa561e33735c37-s.p.3z2z-25kqhk1o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/kotejebi-demo/_next/static/chunks/1sz8iylyqvvvy.css","style"]
+:HL["/kotejebi-demo/_next/static/chunks/15vmkodr216g-.css","style"]
+:HL["https://kotejebi.ge/wp-content/uploads/2026/02/proeqti.png","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"path","t":"oc","k":"kerdzo-ertsartuliani-saxlis-proeqtebi-2","s":["konfiguratori","skola"]},"h":65600,"c":"$Q3"}]]
+1:[["children",{"s":"ru","h":131120,"c":"$Q2"}]]
+0:{"b":"__vY_3kUM9OdrfGro2xsO","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
