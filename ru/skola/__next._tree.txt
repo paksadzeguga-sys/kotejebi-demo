@@ -1,10 +1,10 @@
 :HL["/kotejebi-demo/_next/static/chunks/2qy2uc2usk30p.css","style"]
-:HL["/kotejebi-demo/_next/static/chunks/0u4iwjjfgn6-v.css","style"]
+:HL["/kotejebi-demo/_next/static/chunks/3h0m52kjsw1vj.css","style"]
 :HL["/kotejebi-demo/_next/static/media/ba390068d7828777-s.p.3jyn3nx1h9idx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/kotejebi-demo/_next/static/media/d2aa561e33735c37-s.p.3z2z-25kqhk1o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/kotejebi-demo/_next/static/chunks/3b_hi01c-7yw2.css","style"]
+:HL["/kotejebi-demo/_next/static/chunks/3ygl7v8dncte-.css","style"]
 :HL["/kotejebi-demo/_next/static/media/open-cottage-1280.0ogez6vrauz05.webp","image",{"imageSrcSet":"/kotejebi-demo/_next/static/media/open-cottage-640.3oz1dcv1_m6ne.webp 640w, /kotejebi-demo/_next/static/media/open-cottage-1280.0ogez6vrauz05.webp 1280w","imageSizes":"(width < 48rem) calc(100vw - 2.5rem), (width < 85rem) 55vw, 750px"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"skola","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"ru","h":48,"c":"$Q2"}]]
-0:{"b":"cpT19a6U0Tja1zhosIiI9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"xO9k7ABghB-j4IHUtrvJd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
